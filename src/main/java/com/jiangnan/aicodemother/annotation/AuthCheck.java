@@ -1,4 +1,4 @@
-package com.yupi.yuaicodemother.annotation;
+package com.jiangnan.aicodemother.annotation;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

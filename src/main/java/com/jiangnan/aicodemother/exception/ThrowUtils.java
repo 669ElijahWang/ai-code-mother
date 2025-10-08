@@ -1,4 +1,4 @@
-package com.yupi.yuaicodemother.exception;
+package com.jiangnan.aicodemother.exception;
 
 public class ThrowUtils {
 

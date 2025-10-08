@@ -1,10 +1,10 @@
-package com.yupi.yuaicodemother.exception;
+package com.jiangnan.aicodemother.exception;
 
 import cn.hutool.json.JSONUtil;
-import com.yupi.yuaicodemother.common.BaseResponse;
-import com.yupi.yuaicodemother.common.ResultUtils;
-import com.yupi.yuaicodemother.exception.BusinessException;
-import com.yupi.yuaicodemother.exception.ErrorCode;
+import com.jiangnan.aicodemother.common.BaseResponse;
+import com.jiangnan.aicodemother.common.ResultUtils;
+import com.jiangnan.aicodemother.exception.BusinessException;
+import com.jiangnan.aicodemother.exception.ErrorCode;
 import io.swagger.v3.oas.annotations.Hidden;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
